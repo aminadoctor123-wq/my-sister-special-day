@@ -1,0 +1,452 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy Birthday Dr. AMNA 🎀</title>
+
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg,
+    #ffd6e7, #fbc2eb, #e6ccff, #ffc9de);
+    font-family: 'Poppins', sans-serif;
+    color: #9b3765;
+    overflow-x: hidden;
+    text-align: center;
+}
+
+.container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px 15px;
+}
+
+.card {
+    width: 100%;
+    max-width: 650px;
+    padding: 40px 25px;
+    background: rgba(255,255,255,0.55);
+    backdrop-filter: blur(15px);
+    border: 2px solid white;
+    border-radius: 35px;
+    box-shadow: 0 15px 50px #c66c9c45;
+    animation: appear 1.5s ease;
+    position: relative;
+    z-index: 2;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.top {
+    font-size: 18px;
+    color: #c34d87;
+    letter-spacing: 3px;
+}
+
+h1 {
+    font-family: 'Pacifico', cursive;
+    color: #e34d91;
+    font-size: clamp(35px, 8vw, 55px);
+    margin: 15px 0;
+    text-shadow: 2px 4px 10px #ffafd0;
+}
+
+.name {
+    font-size: clamp(27px, 7vw, 42px);
+    font-weight: 800;
+    color: #a52c70;
+}
+
+.doctor {
+    display: inline-block;
+    background: #fff0f7;
+    border-radius: 50px;
+    padding: 9px 22px;
+    margin: 15px 0;
+    color: #d04488;
+    font-weight: 600;
+}
+
+.cake {
+    font-size: 85px;
+    margin: 15px 0;
+    animation: bounce 2s infinite;
+}
+
+@keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-15px); }
+}
+
+.subtitle {
+    font-size: 17px;
+    font-weight: 500;
+    margin: 12px 0;
+}
+
+.message {
+    line-height: 2;
+    font-size: 15px;
+    margin: 20px auto;
+    max-width: 510px;
+    color: #854264;
+}
+
+.message strong {
+    color: #d33c83;
+}
+
+.divider {
+    color: #e76da6;
+    margin: 15px;
+    font-size: 23px;
+}
+
+button {
+    border: none;
+    padding: 15px 27px;
+    border-radius: 50px;
+    background: linear-gradient(45deg,#f15a9a,#c76bdf);
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    font-family: inherit;
+    cursor: pointer;
+    box-shadow: 0 7px 20px #d85c9b55;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.06);
+}
+
+#surprise {
+    display: none;
+    margin-top: 25px;
+    padding: 20px;
+    border-radius: 20px;
+    background: #fff0f7;
+    animation: appear 0.8s ease;
+    line-height: 1.9;
+}
+
+.footer {
+    margin-top: 25px;
+    font-size: 13px;
+    color: #ae5280;
+}
+
+.floating {
+    position: fixed;
+    bottom: -50px;
+    pointer-events: none;
+    animation: floatUp linear forwards;
+    z-index: 1;
+}
+
+@keyframes floatUp {
+    to {
+        transform: translateY(-115vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+.sparkle {
+    position: fixed;
+    pointer-events: none;
+    font-size: 20px;
+    animation: twinkle 2s infinite alternate;
+}
+
+@keyframes twinkle {
+    from { opacity: 0.3; transform: scale(.7); }
+    to { opacity: 1; transform: scale(1.2); }
+}
+
+@media(max-width: 480px) {
+    .card {
+        padding: 30px 17px;
+        border-radius: 25px;
+    }
+
+    .message {
+        font-size: 14px;
+    }
+
+    .cake {
+        font-size: 70px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="card">
+
+    <div class="top">♡ A SPECIAL DAY ♡</div>
+
+    <h1>Happy Birthday!</h1>
+
+    <div class="name">Dr. AMNA 👑</div>
+
+    <div class="doctor">
+        👩‍⚕️ World's Cutest Doctor
+    </div>
+
+    <div class="cake">🎂</div>
+
+    <p class="subtitle">
+        To my beautiful Bari Behen! 💗
+    </p>
+
+    <div class="divider">♡ ✨ ♡</div>
+
+    <div class="message">
+
+        Happiest Birthday to my prettiest,
+        cutest and most dramatic big sister! 😂💕
+
+        <br><br>
+
+        You're my second mother, my personal
+        therapist, my unpaid life advisor,
+        my secret keeper and my forever bestie. 🥹
+
+        <br><br>
+
+        Sometimes you're my biggest supporter
+        and sometimes my biggest headache...
+        but honestly, I wouldn't exchange you
+        for anyone! 😭❤️
+
+        <br><br>
+
+        May your life be filled with endless
+        happiness, success, good health,
+        beautiful memories and all the love
+        your heart deserves.
+
+        <br><br>
+
+        May your patients always behave,
+        your coffee always be perfect,
+        your stress always be zero,
+        and your beauty never have an expiry date! 😂
+
+        <br><br>
+
+        <strong>
+        And remember, Dr. Sahiba...
+        No matter how old you get,
+        you'll ALWAYS be my bossy little queen! 👑
+        </strong>
+
+        <br><br>
+
+        Thank you for loving me, guiding me,
+        annoying me and tolerating my nonsense.
+
+        You deserve a Nobel Prize for that! 🏆😂
+
+        <br><br>
+
+        May Allah bless you with endless happiness,
+        success, health, barakah and a lifetime
+        of beautiful smiles. Ameen. 🤲
+
+        <br><br>
+
+        <strong>
+        I LOVE YOU SO MUCH, MERI PYARI BARI BEHEN! ❤️
+        </strong>
+
+    </div>
+
+    <div class="divider">🌸 🦋 🌸</div>
+
+    <button onclick="showSurprise()">
+        🎁 Click Here, Birthday Queen!
+    </button>
+
+    <div id="surprise">
+
+        <h2>Hehehe! 😂💗</h2>
+
+        <p>
+            WARNING! ⚠️<br><br>
+
+            You're officially getting older,
+            Doctor Sahiba! 🤭
+
+            But don't worry...
+
+            You're still the prettiest,
+            most annoying and most loved
+            person in my life! 😭💕
+
+            <br><br>
+
+            Lots of hugs, kisses and love
+            from your favourite little troublemaker! 🐣
+
+            <br><br>
+
+            <strong>FOREVER MY FAVOURITE PERSON! 👑</strong>
+        </p>
+
+        <div style="font-size:45px;margin-top:15px">
+            💗🎂🎀🦋
+        </div>
+
+    </div>
+
+    <div class="footer">
+        Made with endless love for Dr. AMNA 💕
+        <br>
+        Your forever little sibling 🥹
+    </div>
+
+</div>
+</div>
+
+<script>
+
+// Birthday confetti
+function celebrate() {
+
+    const end = Date.now() + 5000;
+
+    (function frame() {
+
+        confetti({
+            particleCount: 5,
+            spread: 100,
+            startVelocity: 35,
+            origin: {
+                x: Math.random(),
+                y: Math.random() * 0.6
+            },
+            colors: [
+                '#ff4f9a',
+                '#ffb6d9',
+                '#ffffff',
+                '#d6a4ff',
+                '#ffdf80'
+            ]
+        });
+
+        if (Date.now() < end) {
+            requestAnimationFrame(frame);
+        }
+
+    })();
+
+    confetti({
+        particleCount: 200,
+        spread: 150,
+        origin: { y: 0.6 },
+        colors: ['#ff4f9a','#ffffff','#ffdf80','#d6a4ff']
+    });
+}
+
+// Surprise button
+function showSurprise() {
+
+    const box = document.getElementById('surprise');
+
+    box.style.display = 'block';
+
+    celebrate();
+
+    box.scrollIntoView({
+        behavior: 'smooth',
+        block: 'nearest'
+    });
+}
+
+// Initial celebration
+window.addEventListener('load', () => {
+    setTimeout(celebrate, 1000);
+});
+
+// Floating hearts, flowers and butterflies
+const emojis = [
+    '💗', '💕', '🦋', '🌸',
+    '✨', '🎀', '💖', '🌷'
+];
+
+function createFloating() {
+
+    const element = document.createElement('div');
+
+    element.className = 'floating';
+
+    element.innerText =
+        emojis[Math.floor(Math.random() * emojis.length)];
+
+    element.style.left = Math.random() * 100 + 'vw';
+
+    element.style.fontSize =
+        (18 + Math.random() * 20) + 'px';
+
+    const duration = 5 + Math.random() * 5;
+
+    element.style.animationDuration = duration + 's';
+
+    document.body.appendChild(element);
+
+    setTimeout(() => {
+        element.remove();
+    }, duration * 1000);
+}
+
+setInterval(createFloating, 450);
+
+// Twinkling sparkles
+for (let i = 0; i < 15; i++) {
+
+    const sparkle = document.createElement('div');
+
+    sparkle.className = 'sparkle';
+    sparkle.innerText = '✦';
+
+    sparkle.style.left = Math.random() * 100 + 'vw';
+    sparkle.style.top = Math.random() * 100 + 'vh';
+
+    sparkle.style.animationDelay =
+        Math.random() * 2 + 's';
+
+    document.body.appendChild(sparkle);
+}
+
+</script>
+
+</body>
+</html>
